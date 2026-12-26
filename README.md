@@ -127,14 +127,25 @@ pipeline is run on Kaggle; it never writes one to disk inside the repository. Do
 commit `inputs/`, `project/` or any configuration that contains a token — `.gitignore`
 already excludes them.
 
+## Data
+
+The reference values, predicted solvent accessibilities, dataset sequences and the
+summary tables behind every figure are deposited at Zenodo:
+https://doi.org/10.5281/zenodo.25655413 (CC BY 4.0). They are not in this repository;
+see `inputs/PUT_YOUR_4_INPUT_FILES_HERE.txt`.
+
 ## Licence
 
-No licence file is included yet, so default copyright applies and the repository owner
-should choose and add one before any public release. The third-party components used
-here — ESM-2 (`fair-esm`), LightGBM, scikit-learn, PyTorch, NumPy, pandas, Biopython and
-MMseqs2 — are each distributed under their own licence; check each project's terms
-before redistributing anything derived from them. The MENV reference data and the
-original Fortran implementation belong to their authors.
+MIT, see [LICENSE](LICENSE). All code here was written for this project; no third-party
+source is included. The dependencies are used through their public interfaces and keep
+their own licences (fair-esm MIT, LightGBM MIT, PyTorch BSD-3-Clause, XGBoost
+Apache-2.0, Biopython BSD-style). MMseqs2 is GPL-3.0; it is not redistributed here, but
+downloaded during setup and run as a separate program, so its terms apply to that
+binary and not to this code. The MENV reference data and the original Fortran
+implementation belong to their authors.
+
+The Zenodo deposit of the sequences and result tables is released under Creative
+Commons Attribution 4.0 (CC BY 4.0), which is a data licence rather than a software one.
 
 ## Project team
 
@@ -167,13 +178,3 @@ heterogeneity: Response of amino acid side chains to their local environment.
 Proteins: Structure, Function, and Bioinformatics, 72(2), 646-659.
 https://doi.org/10.1002/prot.21958
 ```
-
-## License
-
-The software in this repository is released under the MIT License.
-See [LICENSE](LICENSE) for the full licence text.
-
-The separate Zenodo deposit of FASTA files and result tables is intended
-to use the Creative Commons Attribution 4.0 International (CC BY 4.0)
-licence. Data provenance and any third-party restrictions should be
-checked against the relevant source repositories and database policies.

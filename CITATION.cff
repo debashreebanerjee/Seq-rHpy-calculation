@@ -43,6 +43,44 @@ abstract: >-
 keywords:
   - protein microenvironment
   - hydrophobicity
+  - relative solvent accessibility
   - protein language model
   - contact prediction
   - ESM-2
+  - MENV
+preferred-citation:
+  type: article
+  title: >-
+    Computing the microenvironment hydrophobicity descriptor rHpy1 from
+    protein sequence using a protein language model
+  authors:
+    - family-names: Bandyopadhyay
+      given-names: Debashree
+    - family-names: Gulati
+      given-names: Raghav
+    - family-names: Mishra
+      given-names: Abhishek
+    - family-names: Kumar
+      given-names: Aditya
+    - family-names: Sudipta
+      given-names: Swati
+  year: 2026
+references:
+  - type: data
+    title: >-
+      Sequence-based computation of the microenvironment hydrophobicity
+      descriptor rHpy1: reference values, predicted solvent accessibility
+      and result summaries
+    doi: 10.5281/zenodo.25655413
+    year: 2026
+    authors:
+      - family-names: Bandyopadhyay
+        given-names: Debashree
+      - family-names: Gulati
+        given-names: Raghav
+      - family-names: Mishra
+        given-names: Abhishek
+      - family-names: Kumar
+        given-names: Aditya
+      - family-names: Sudipta
+        given-names: Swati
