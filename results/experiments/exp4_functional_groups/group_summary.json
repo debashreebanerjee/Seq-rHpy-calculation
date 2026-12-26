@@ -1,0 +1,32 @@
+{
+ "groups": [
+  "AD",
+  "AM",
+  "AP",
+  "AS",
+  "CM",
+  "CO",
+  "GS",
+  "HP",
+  "HS",
+  "OL",
+  "PH",
+  "RS",
+  "TE",
+  "TO"
+ ],
+ "best_group": "HP",
+ "worst_group": "CM",
+ "methods": [
+  "PIPELINE (sequence only)",
+  "null rHpy = 1",
+  "functional-group-type mean",
+  "(amino acid, group) mean",
+  "Random forest, sequence + predicted RSA",
+  "gradient boosting (xgboost), sequence features",
+  "MLP, ESM-2 embeddings",
+  "Learned (CV): sequence + neighbours + burial",
+  "ORACLE: predicted contacts + actual BF",
+  "ORACLE: true contacts + predicted BF"
+ ]
+}

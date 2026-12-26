@@ -1,0 +1,53 @@
+{
+  "checks": {
+    "cluster_overlap_calibration_fit": 0,
+    "cluster_overlap_calibration_validation": 0,
+    "cluster_overlap_fit_validation": 0,
+    "exact_sequence_overlap_calibration_fit": 0,
+    "exact_sequence_overlap_calibration_validation": 0,
+    "exact_sequence_overlap_fit_validation": 0,
+    "exact_sequence_overlap_s2_s4": 0,
+    "pdb_overlap_calibration_fit": 0,
+    "pdb_overlap_calibration_validation": 0,
+    "pdb_overlap_fit_validation": 0,
+    "pdb_overlap_s2_s4": 0
+  },
+  "mmseqs2_install": {
+    "attempts": [],
+    "cpu_variants": [
+      "avx2",
+      "sse41",
+      "sse2"
+    ],
+    "exe": "/usr/bin/mmseqs",
+    "source": "PATH",
+    "version": "13-45111+ds-2"
+  },
+  "run_signature_after_split": "22e3bf069b9431e4381e",
+  "s2_chains_removed_exact_sequence_in_s4": 14,
+  "s2_chains_removed_longer_than_esm_limit": 14,
+  "s2_chains_removed_pdb_in_s4": 0,
+  "s2_exact_duplicate_sequences_removed": 4543,
+  "s2_usable_chains": 16284,
+  "s4_similarity_bins": {
+    "30-50%": 1242,
+    "50-70%": 853,
+    "70-90%": 1663,
+    "<30%/no hit": 3917,
+    ">=90%": 7242
+  },
+  "similarity_method": "mmseqs2 13-45111+ds-2 (min-seq-id 0.3, coverage 0.5, cov-mode 0)",
+  "split_counts": {
+    "chains": {
+      "calibration": 1172,
+      "fit": 8190,
+      "validation": 2351
+    },
+    "pdbs": {
+      "calibration": 763,
+      "fit": 4903,
+      "validation": 1453
+    }
+  },
+  "split_sha256_16": "d6e02b705c159aa3"
+}

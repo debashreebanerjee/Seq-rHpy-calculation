@@ -1,0 +1,9 @@
+threshold,value
+atom_cumulative_le_4p75,0.329134464263916
+atom_inner,0.33210182189941406
+atom_transition,0.12381687760353088
+baseline_A_cal_le_4p55,0.359619140625
+baseline_A_raw_le_4p55,0.93017578125
+candidate_tau,0.0019026632529605336
+residue_le_4p55,0.381591796875
+residue_le_4p75,0.38330078125

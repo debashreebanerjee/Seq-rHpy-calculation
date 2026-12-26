@@ -1,0 +1,14 @@
+{
+ "method": "mmseqs2 13-45111+ds-2 -s 7.5",
+ "identity_threshold": 0.3,
+ "coverage": 0.5,
+ "n_eval_chains": 14902,
+ "status_counts": {
+  "PASS": 8,
+  "WARN": 2,
+  "INFO": 2,
+  "FAIL": 1,
+  "MANUAL": 1
+ },
+ "created": "2026-12-13 14:03:14"
+}

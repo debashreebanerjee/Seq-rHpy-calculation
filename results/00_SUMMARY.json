@@ -1,0 +1,513 @@
+{
+ "created": "2026-12-13 15:48:48",
+ "run_mode": "full",
+ "s4_scope": "all",
+ "run_signature": "22e3bf069b9431e4381e",
+ "chosen_models": {
+  "residue_model": "B",
+  "atom_model": "D2cum",
+  "expected_weight_method": "A",
+  "strip_smoothing_method": "A",
+  "selection_rule": "simplest candidate whose paired PDB-grouped bootstrap score difference to the best has a 95% interval including 0; scores: residue = mean AP(<=4.55, <=4.75); atom = mean AP(inner, cumulative <=4.75) at natural prevalence; smoothing = per-atom summed expected-weight MAE"
+ },
+ "thresholds": {
+  "atom_cumulative_le_4p75": 0.329134464263916,
+  "atom_inner": 0.33210182189941406,
+  "atom_transition": 0.12381687760353088,
+  "baseline_A_cal_le_4p55": 0.359619140625,
+  "baseline_A_raw_le_4p55": 0.93017578125,
+  "candidate_tau": 0.0019026632529605336,
+  "residue_le_4p55": 0.381591796875,
+  "residue_le_4p75": 0.38330078125
+ },
+ "s2_validation_selected_residue_model": [
+  {
+   "task": "residue_le_4p55",
+   "n_rows": 34202596,
+   "weighted_n": 34202596,
+   "positives": 926623,
+   "prevalence": 0.0270921832950925,
+   "average_precision": 0.807874698798752,
+   "roc_auc": 0.9769613804065188,
+   "threshold": 0.381591796875,
+   "threshold_source": "F1-optimal on this data",
+   "precision": 0.8238849065789253,
+   "recall": 0.6885367619841078,
+   "f1": 0.7501546131144843,
+   "mcc": 0.7469866698017668,
+   "tp": 638014,
+   "fp": 136383,
+   "fn": 288609,
+   "tn": 33139590,
+   "brier": 0.0098349384830191,
+   "log_loss": 0.0398057754284461,
+   "ece": 0.0004660348697766,
+   "model": "B",
+   "probabilities": "cal",
+   "selection_score_point": 0.8125839713442915,
+   "selection_score_ci95": "[0.8042, 0.8214]"
+  },
+  {
+   "task": "residue_le_4p75",
+   "n_rows": 34202596,
+   "weighted_n": 34202596,
+   "positives": 971784,
+   "prevalence": 0.0284125801445013,
+   "average_precision": 0.8172932438898309,
+   "roc_auc": 0.9767859431268596,
+   "threshold": 0.38330078125,
+   "threshold_source": "F1-optimal on this data",
+   "precision": 0.83534893598416,
+   "recall": 0.688116906637689,
+   "f1": 0.7546184623388172,
+   "mcc": 0.7518621137924799,
+   "tp": 668701,
+   "fp": 131804,
+   "fn": 303083,
+   "tn": 33099008,
+   "brier": 0.0100119680056169,
+   "log_loss": 0.0406711989467027,
+   "ece": 0.0008422989208208,
+   "model": "B",
+   "probabilities": "cal",
+   "selection_score_point": 0.8125839713442915,
+   "selection_score_ci95": "[0.8042, 0.8214]"
+  }
+ ],
+ "s2_validation_selected_atom_model": [
+  {
+   "task": "atom_inner_le_4p55",
+   "n_rows": 217134766,
+   "weighted_n": 395069436,
+   "positives": 1589017,
+   "prevalence": 0.0040221208101757,
+   "average_precision": 0.6961533352337282,
+   "roc_auc": 0.98374750140776,
+   "threshold": 0.332101821899414,
+   "threshold_source": "F1-optimal on this data",
+   "precision": 0.7982828737681361,
+   "recall": 0.5723204975151305,
+   "f1": 0.6666752191701188,
+   "mcc": 0.6748489475900412,
+   "tp": 909427,
+   "fp": 229802,
+   "fn": 679590,
+   "tn": 393250617,
+   "brier": 0.0018974990464047,
+   "log_loss": 0.0088638157615675,
+   "ece": 5.92547066126e-05,
+   "residue_model": "B",
+   "atom_model": "D2cum",
+   "probabilities": "cal",
+   "selection_score_point": 0.6933721734353961,
+   "selection_score_ci95": "[0.6827, 0.7039]"
+  },
+  {
+   "task": "atom_cumulative_le_4p75",
+   "n_rows": 217134766,
+   "weighted_n": 395069436,
+   "positives": 1923494,
+   "prevalence": 0.0048687491988117,
+   "average_precision": 0.6905910116370642,
+   "roc_auc": 0.9824793779204088,
+   "threshold": 0.329134464263916,
+   "threshold_source": "F1-optimal on this data",
+   "precision": 0.7991351944214913,
+   "recall": 0.5590997424478579,
+   "f1": 0.6579072136252267,
+   "mcc": 0.6671162011317668,
+   "tp": 1075425,
+   "fp": 270311,
+   "fn": 848069,
+   "tn": 392875631,
+   "brier": 0.0023340999137772,
+   "log_loss": 0.0107417486149443,
+   "ece": 7.1108771683e-05,
+   "residue_model": "B",
+   "atom_model": "D2cum",
+   "probabilities": "cal",
+   "selection_score_point": 0.6933721734353961,
+   "selection_score_ci95": "[0.6827, 0.7039]"
+  },
+  {
+   "task": "atom_transition_strip",
+   "n_rows": 217134766,
+   "weighted_n": 395069436,
+   "positives": 334477,
+   "prevalence": 0.0008466283886359,
+   "average_precision": 0.1591926059256028,
+   "roc_auc": 0.9667959155689888,
+   "threshold": 0.151382066309452,
+   "threshold_source": "F1-optimal on this data",
+   "precision": 0.257966798134457,
+   "recall": 0.2571477261515739,
+   "f1": 0.2575566109490756,
+   "mcc": 0.2569288312062092,
+   "tp": 86010,
+   "fp": 247405,
+   "fn": 248467,
+   "tn": 394487554,
+   "brier": 0.0007642517959166,
+   "log_loss": 0.0040759612203667,
+   "ece": 6.06760447342e-05,
+   "residue_model": "B",
+   "atom_model": "D2cum",
+   "probabilities": "cal",
+   "selection_score_point": 0.6933721734353961,
+   "selection_score_ci95": "[0.6827, 0.7039]"
+  }
+ ],
+ "s4_contact_metrics": [
+  {
+   "stratum": "all",
+   "task": "residue_le_4p55_selected",
+   "weighted_n": 646063185.0,
+   "positives": 17118555,
+   "prevalence": 0.0264967195120396,
+   "average_precision_hist": 0.8269008818576775,
+   "roc_auc_hist": 0.9819613586300928,
+   "frozen_threshold": 0.381591796875,
+   "brier": 0.0090602446720101,
+   "log_loss": 0.0361433883383683,
+   "precision": 0.8281113114044265,
+   "recall": 0.7155734815234113,
+   "f1": 0.7677402756124503,
+   "mcc": 0.7640279492474745,
+   "tp": 12249584,
+   "fp": 2542611,
+   "fn": 4868971,
+   "tn": 626402019.0,
+   "ece_20_fixed_bins": 0.0008808941774384
+  },
+  {
+   "stratum": "all",
+   "task": "residue_le_4p75_selected",
+   "weighted_n": 646063185.0,
+   "positives": 17987996,
+   "prevalence": 0.0278424717854802,
+   "average_precision_hist": 0.8363337181020198,
+   "roc_auc_hist": 0.9817964940419164,
+   "frozen_threshold": 0.38330078125,
+   "brier": 0.0092281290885236,
+   "log_loss": 0.0370317093557381,
+   "precision": 0.8405303189090177,
+   "recall": 0.7145117221507054,
+   "f1": 0.7724148284432117,
+   "mcc": 0.7691033369041161,
+   "tp": 12852634,
+   "fp": 2438467,
+   "fn": 5135362,
+   "tn": 625636722.0,
+   "ece_20_fixed_bins": 0.001309042370383
+  },
+  {
+   "stratum": "all",
+   "task": "residue_le_4p55_baselineA_raw",
+   "weighted_n": 646063185.0,
+   "positives": 17118555,
+   "prevalence": 0.0264967195120396,
+   "average_precision_hist": 0.8034042784791886,
+   "roc_auc_hist": 0.9769661792093522,
+   "frozen_threshold": 0.93017578125,
+   "brier": 0.0426863477229229,
+   "log_loss": 0.1554910583560285,
+   "precision": 0.8107492465820451,
+   "recall": 0.6853140933916443,
+   "f1": 0.7427732102560635,
+   "mcc": 0.7391074339981364,
+   "tp": 11731587,
+   "fp": 2738469,
+   "fn": 5386968,
+   "tn": 626206161.0,
+   "ece_20_fixed_bins": 0.0977838044798209
+  },
+  {
+   "stratum": "all",
+   "task": "residue_le_4p55_baselineA_cal",
+   "weighted_n": 646063185.0,
+   "positives": 17118555,
+   "prevalence": 0.0264967195120396,
+   "average_precision_hist": 0.7988427093464315,
+   "roc_auc_hist": 0.9769337098482784,
+   "frozen_threshold": 0.359619140625,
+   "brier": 0.009888310493343,
+   "log_loss": 0.0397376431198201,
+   "precision": 0.8154851040064007,
+   "recall": 0.6818567338189467,
+   "f1": 0.7427081718405393,
+   "mcc": 0.7394442089257963,
+   "tp": 11672402,
+   "fp": 2641044,
+   "fn": 5446153,
+   "tn": 626303586.0,
+   "ece_20_fixed_bins": 0.0007587500892396
+  },
+  {
+   "stratum": "all",
+   "task": "atom_inner_le_4p55",
+   "weighted_n": 39724514216.0,
+   "positives": 152755195,
+   "prevalence": 0.0038453634491136,
+   "average_precision_hist": 0.7000242739836043,
+   "roc_auc_hist": 0.9568631681418842,
+   "frozen_threshold": 0.332101821899414,
+   "brier": 0.0017997503116709,
+   "log_loss": 0.0106449169153683,
+   "precision": 0.7955806291825163,
+   "recall": 0.5766183074821122,
+   "f1": 0.6686295166207319,
+   "mcc": 0.6762772275887878,
+   "tp": 88081442,
+   "fp": 22631965,
+   "fn": 64673753,
+   "tn": 39549127056.0,
+   "ece_20_fixed_bins": 0.0002982743261743
+  },
+  {
+   "stratum": "all",
+   "task": "atom_cumulative_le_4p75",
+   "weighted_n": 39724514216.0,
+   "positives": 185766720,
+   "prevalence": 0.004676374869933,
+   "average_precision_hist": 0.6939593909994491,
+   "roc_auc_hist": 0.9527602051114904,
+   "frozen_threshold": 0.329134464263916,
+   "brier": 0.0022243661776478,
+   "log_loss": 0.0133511110294798,
+   "precision": 0.7967866316680008,
+   "recall": 0.5637077836116179,
+   "f1": 0.6602817639006944,
+   "mcc": 0.6689275505876318,
+   "tp": 104718146,
+   "fp": 26707435,
+   "fn": 81048574,
+   "tn": 39512040061.0,
+   "ece_20_fixed_bins": 0.0004129682926547
+  },
+  {
+   "stratum": "all",
+   "task": "atom_transition_strip",
+   "weighted_n": 39724514216.0,
+   "positives": 33011525,
+   "prevalence": 0.0008310114208194,
+   "average_precision_hist": 0.165848060994031,
+   "roc_auc_hist": 0.9283366690316422,
+   "frozen_threshold": 0.1238168776035308,
+   "brier": 0.0007464807359408,
+   "log_loss": 0.0045947626771077,
+   "precision": 0.2292907325805268,
+   "recall": 0.2948836201902214,
+   "f1": 0.2579831727439944,
+   "mcc": 0.2593310035503014,
+   "tp": 9734558,
+   "fp": 32720529,
+   "fn": 23276967,
+   "tn": 39658782162.0,
+   "ece_20_fixed_bins": 0.0001815465339321
+  }
+ ],
+ "rhpy_headline": {
+  "MAE": 0.18281359168925007,
+  "R2": 0.16667781053365083,
+  "RMSE": 0.23213555379941675,
+  "bias": 0.03613751111127517,
+  "pearson_r": 0.5233154795862733,
+  "spearman_rho": 0.5032911539569923
+ },
+ "rhpy_headline_ci95": {
+  "MAE_ci95": [
+   0.18259107304046754,
+   0.1830261751994074
+  ],
+  "pearson_r_ci95": [
+   0.5217794329828082,
+   0.5248710955706108
+  ]
+ },
+ "rhpy_n": {
+  "groups": 12279608,
+  "chains": 14902,
+  "pdb_entries": 7922
+ },
+ "rhpy_variants": {
+  "cv_calibrated": {
+   "MAE": 0.16155684302089343,
+   "pearson_r": 0.586154986130168
+  },
+  "null_rhpy_1": {
+   "MAE": 0.578154969116278,
+   "pearson_r": NaN
+  },
+  "oracle_contacts": {
+   "MAE": 0.1530268481748468,
+   "pearson_r": 0.7080987542079213
+  },
+  "oracle_contacts_actualBF": {
+   "MAE": 0.06145310720150233,
+   "pearson_r": 0.9245862018086005
+  },
+  "predicted": {
+   "MAE": 0.18281359168925007,
+   "pearson_r": 0.5233154795862733
+  },
+  "predicted_actualBF": {
+   "MAE": 0.12183069178137919,
+   "pearson_r": 0.7468078295483623
+  },
+  "predicted_gauss": {
+   "MAE": 0.18440604843897956,
+   "pearson_r": 0.5199015808941833
+  },
+  "predicted_redundant": {
+   "MAE": 0.26524846274229447,
+   "pearson_r": 0.4719685843970582
+  }
+ },
+ "neighbour_lists": {
+  "G_all": {
+   "file": "ALL_chains_group_rhpy_predicted.parquet",
+   "rows": 12306206
+  },
+  "A": {
+   "file": "example_chains_inner_neighbours_0_to_4p55.csv.gz",
+   "rows": 228017,
+   "chains": 25
+  },
+  "B": {
+   "file": "example_chains_strip_neighbours_4p55_to_4p75.csv.gz",
+   "rows": 29412,
+   "chains": 25
+  },
+  "D": {
+   "file": "example_chains_rhpy1_weighted_neighbours.csv.gz",
+   "rows": 257429,
+   "chains": 25
+  },
+  "E": {
+   "file": "example_chains_atomwise_neighbour_counts.csv.gz",
+   "rows": 33199,
+   "chains": 25
+  },
+  "F": {
+   "file": "example_chains_group_nonredundant_neighbours.csv.gz",
+   "rows": 177905,
+   "chains": 24
+  }
+ },
+ "experiments": {
+  "exp1_baselines": {
+   "n_groups": 12279608,
+   "n_chains": 14902,
+   "n_pdb": 7922,
+   "cv_folds": 5,
+   "cv_grouping": "PDB entry + 30 % identity cluster (union)",
+   "max_train_rows_per_fold": 500000,
+   "pipeline": {
+    "pearson_r": 0.5233154795862733,
+    "MAE": 0.18281359168925054,
+    "ci": [
+     0.5217794329828072,
+     0.5248710955706108
+    ]
+   },
+   "best_baseline": {
+    "name": "Random forest, sequence + predicted RSA",
+    "pearson_r": 0.6118351567548037,
+    "MAE": 0.1569167618659338
+   },
+   "pipeline_significantly_better_pearson_than": [
+    "training-fold global mean",
+    "amino-acid-specific mean",
+    "functional-group-type mean",
+    "(amino acid, group) mean",
+    "Random forest, sequence features",
+    "gradient boosting (xgboost), sequence features",
+    "MLP, one-hot sequence window"
+   ],
+   "esm_embedding_baseline": "included"
+  },
+  "exp2_leakage": {
+   "method": "mmseqs2 13-45111+ds-2 -s 7.5",
+   "identity_threshold": 0.3,
+   "coverage": 0.5,
+   "n_eval_chains": 14902,
+   "status_counts": {
+    "PASS": 8,
+    "WARN": 2,
+    "INFO": 2,
+    "FAIL": 1,
+    "MANUAL": 1
+   },
+   "created": "2026-12-13 14:03:14"
+  },
+  "exp4_functional_groups": {
+   "groups": [
+    "AD",
+    "AM",
+    "AP",
+    "AS",
+    "CM",
+    "CO",
+    "GS",
+    "HP",
+    "HS",
+    "OL",
+    "PH",
+    "RS",
+    "TE",
+    "TO"
+   ],
+   "best_group": "HP",
+   "worst_group": "CM",
+   "methods": [
+    "PIPELINE (sequence only)",
+    "null rHpy = 1",
+    "functional-group-type mean",
+    "(amino acid, group) mean",
+    "Random forest, sequence + predicted RSA",
+    "gradient boosting (xgboost), sequence features",
+    "MLP, ESM-2 embeddings",
+    "Learned (CV): sequence + neighbours + burial",
+    "ORACLE: predicted contacts + actual BF",
+    "ORACLE: true contacts + predicted BF"
+   ]
+  },
+  "exp5_robustness": {
+   "effective_sample_size": {
+    "functional_groups": 12279608,
+    "chains": 14902,
+    "pdb_entries": 7922,
+    "identity_clusters_30": 3416
+   },
+   "rcsb_metadata": true,
+   "headline_pdb_vs_cluster_bootstrap": [
+    {
+     "bootstrap_unit": "PDB entry",
+     "pearson_r": 0.5233154795862733,
+     "pearson_r_lo": 0.5217794329828072,
+     "pearson_r_hi": 0.5248710955706108,
+     "MAE": 0.18281359168925054
+    },
+    {
+     "bootstrap_unit": "30% identity cluster",
+     "pearson_r": 0.523315479586275,
+     "pearson_r_lo": 0.5173577927835384,
+     "pearson_r_hi": 0.5292086919775445,
+     "MAE": 0.18281359168925054
+    },
+    {
+     "bootstrap_unit": "chain",
+     "pearson_r": 0.5233154795862678,
+     "pearson_r_lo": 0.5222110486743992,
+     "pearson_r_hi": 0.5244068683051111,
+     "MAE": 0.18281359168925035
+    }
+   ],
+   "jackknife_pearson_range": [
+    0.5232515425041396,
+    0.5234338706707798
+   ],
+   "recommendation": "add more independent protein chains (different PDB entries, < 30 % identity to each other and to S2): see ci_width_vs_number_of_proteins.csv"
+  }
+ }
+}

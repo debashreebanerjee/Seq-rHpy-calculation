@@ -1,0 +1,38 @@
+# configuration of scripts/smoke_test.sh (synthetic proteins, tiny ESM-2) -- do not use for real runs
+project_dir: smoke_project
+results_dir: smoke_RESULTS
+inputs_dir: smoke_inputs
+run_mode: smoke
+config_overrides:
+  SEED: 42
+  R_INNER: 4.55
+  R_OUTER: 4.75
+  SWITCH_FUNCTION: charmm_cubic
+  MMSEQS_REQUIRED: false
+  N_JOBS: 2
+  LABEL_WORKERS: 2
+  EXPORT_CSV_PARTS: false
+  SHARD_CHAINS: 6
+s4_scope: all
+stages:
+  legacy_export: true
+  oracle: true
+  esm_embedding_baseline: true
+  rcsb_metadata: false
+  sanity_and_unit_tests: true
+experiments:
+  n_boot: 100
+  n_boot_spearman: 30
+  cv_folds: 3
+  rf_trees: 50
+  max_train_rows: 1500
+cleanup:
+  enabled: true
+parallel:
+  threads_per_esm_worker: 1
+  esm_workers: 2
+  max_long_jobs: 2
+  cpu_workers: 2
+job:
+  min_minutes_for_fit_stage: 1
+  stop_margin_minutes: 1

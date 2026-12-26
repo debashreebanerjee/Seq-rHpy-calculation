@@ -1,0 +1,25 @@
+{
+  "actual_rhpy_json": {
+    "bytes": 1853628221,
+    "path": "<PROJECT_ROOT>/project/inputs/menv_results.json",
+    "sha256": "357b0e7100dd0d7497a3d66d75a9fdcf4115d2be75326c60f0d616e133e642c0"
+  },
+  "actual_rhpy_table": null,
+  "menv_docx": {
+    "bytes": 277061,
+    "path": "<PROJECT_ROOT>/project/inputs/MENV_Calculation_Draft(1).docx",
+    "sha256": "888937976dff0a042541a3fa6aeb73b067899ff5cf5d8eded8554da7c165abcd"
+  },
+  "menv_run_summary": null,
+  "rsa_json": {
+    "bytes": 76288024,
+    "path": "<PROJECT_ROOT>/project/inputs/rsa_predictions_raw.json",
+    "sha256": "60998886f06df16996a67e0d9333b54bf3797cc9ca807a1071995b8cdb046b67"
+  },
+  "s2_id_list": null,
+  "s4_fasta": {
+    "bytes": 3793672,
+    "path": "<PROJECT_ROOT>/project/inputs/s4_deduplicated.fasta",
+    "sha256": "415b150764cda0555bcf7a331b6127b65d55cbfe29a2491032e7119e18893ae6"
+  }
+}

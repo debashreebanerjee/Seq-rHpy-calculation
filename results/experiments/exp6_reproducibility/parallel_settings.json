@@ -1,0 +1,20 @@
+{
+ "esm": [
+  16,
+  4,
+  16
+ ],
+ "per_part": [
+  56,
+  1,
+  56
+ ],
+ "config": {
+  "cpus": "auto",
+  "ram_gb": "auto",
+  "threads_per_esm_worker": 4,
+  "esm_workers": "auto",
+  "max_long_jobs": "auto",
+  "cpu_workers": "auto"
+ }
+}

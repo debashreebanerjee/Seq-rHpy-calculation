@@ -1,0 +1,26 @@
+# conda environment for the rHpy pipeline  (created by scripts/setup_env.sh)
+#   conda env create -f env/environment.yml        (or: mamba env create -f env/environment.yml)
+# CPU-only PyTorch + fair-esm are installed with pip afterwards by scripts/setup_env.sh (no GPU needed).
+name: rhpy
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - pandas>=2.1
+  - scipy>=1.11
+  - scikit-learn>=1.3
+  - lightgbm>=4.0
+  - xgboost>=2.0
+  - biopython>=1.81
+  - pyarrow>=14
+  - joblib
+  - matplotlib
+  - pyyaml
+  - requests
+  - ijson              # streams the (multi-GB) menv_results.json instead of loading it at once
+  - pytest
+  - mmseqs2            # real 30 %-identity clustering (no approximate k-mer fallback)
+  - pip

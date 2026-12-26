@@ -1,0 +1,4 @@
+{
+ "type_means": "type means of PREDICTED values, cross-fitted over the Experiment-1 folds (other folds only)",
+ "folds": "same as Experiment 1"
+}

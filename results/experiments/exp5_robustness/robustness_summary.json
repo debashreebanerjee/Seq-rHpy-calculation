@@ -1,0 +1,37 @@
+{
+ "effective_sample_size": {
+  "functional_groups": 12279608,
+  "chains": 14902,
+  "pdb_entries": 7922,
+  "identity_clusters_30": 3416
+ },
+ "rcsb_metadata": true,
+ "headline_pdb_vs_cluster_bootstrap": [
+  {
+   "bootstrap_unit": "PDB entry",
+   "pearson_r": 0.5233154795862733,
+   "pearson_r_lo": 0.5217794329828072,
+   "pearson_r_hi": 0.5248710955706108,
+   "MAE": 0.18281359168925054
+  },
+  {
+   "bootstrap_unit": "30% identity cluster",
+   "pearson_r": 0.523315479586275,
+   "pearson_r_lo": 0.5173577927835384,
+   "pearson_r_hi": 0.5292086919775445,
+   "MAE": 0.18281359168925054
+  },
+  {
+   "bootstrap_unit": "chain",
+   "pearson_r": 0.5233154795862678,
+   "pearson_r_lo": 0.5222110486743992,
+   "pearson_r_hi": 0.5244068683051111,
+   "MAE": 0.18281359168925035
+  }
+ ],
+ "jackknife_pearson_range": [
+  0.5232515425041396,
+  0.5234338706707798
+ ],
+ "recommendation": "add more independent protein chains (different PDB entries, < 30 % identity to each other and to S2): see ci_width_vs_number_of_proteins.csv"
+}

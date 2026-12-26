@@ -1,0 +1,18 @@
+{
+  "n_ids": 7188,
+  "n_used": 7188,
+  "report": {
+    "n_ids": 7188,
+    "searched": [
+      "MENV_Calculation_Draft(1).docx",
+      "PUT_YOUR_4_INPUT_FILES_HERE.txt",
+      "menv_results.json",
+      "rsa_predictions_bounded.csv",
+      "rsa_predictions_raw.json",
+      "s4_deduplicated.fasta"
+    ],
+    "source": "docx:MENV_Calculation_Draft(1).docx:Table S2"
+  },
+  "run_mode": "full",
+  "s2_pdb_ids_also_in_s4_fasta": []
+}

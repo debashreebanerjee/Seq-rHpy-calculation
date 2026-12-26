@@ -1,0 +1,4 @@
+"method","fit_seconds","predict_seconds_per_100k_pairs","parameters"
+"A",0,0,"1 number"
+"B",0.9851760864257812,0.01965154222503134,"60 trees + isotonic"
+"D",2.6853721141815186,0.052672420467566476,"32 trees x 4 classes + temperature"
