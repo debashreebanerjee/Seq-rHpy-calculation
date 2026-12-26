@@ -1,0 +1,46 @@
+{
+  "atom_feature_dims": {
+    "D1": 8,
+    "D2": 40,
+    "D2cum": 40,
+    "D792c": 792
+  },
+  "atom_rows": {
+    "calib": 3519974,
+    "fit": 3000000,
+    "fit_class_counts": [
+      1809944,
+      980256,
+      209800
+    ]
+  },
+  "candidate_thresholds_calibration_fold": {
+    "A": 0.0014663467837466924,
+    "B": 0.0019026632529605336,
+    "C": 0.001849859793915511
+  },
+  "fitted_at": "2026-12-08 12:53:29",
+  "method_A_mean_transition_weight_S2_train": 0.4787108466680285,
+  "method_D_bin_weights": [
+    0.9451428016900332,
+    0.6781320050829631,
+    0.31867228993112584,
+    0.05367050195168547
+  ],
+  "pca_explained_variance": 0.7464555501937866,
+  "raw_coherence_violation_fraction_B": 0.20342387298287665,
+  "run_signature": "22e3bf069b9431e4381e",
+  "sample_prevalence_A": 0.16987629737728618,
+  "sample_rows": {
+    "calib": 754292,
+    "main": 967362
+  },
+  "sample_rows_A": 146642,
+  "stages_done": {
+    "atom_models": "22e3bf069b9431e4381e",
+    "baseline_A": "22e3bf069b9431e4381e",
+    "residue_BC": "22e3bf069b9431e4381e",
+    "smoothing": "22e3bf069b9431e4381e"
+  },
+  "u792_rows": 537943
+}

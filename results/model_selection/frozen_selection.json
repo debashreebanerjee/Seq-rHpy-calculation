@@ -1,0 +1,181 @@
+{
+  "atom_evidence": {
+    "D0": {
+      "diff_ci95": [
+        0.441016357657956,
+        0.4598236831952345
+      ],
+      "diff_to_best": 0.45075505482373257,
+      "point": 0.24261711861166357
+    },
+    "D1": {
+      "diff_ci95": [
+        0.03383081432813204,
+        0.03794789328655033
+      ],
+      "diff_to_best": 0.03583142587302868,
+      "point": 0.6575407475623675
+    },
+    "D2": {
+      "diff_ci95": [
+        0.0015887181015635048,
+        0.0018486754559469188
+      ],
+      "diff_to_best": 0.0017172601593694603,
+      "point": 0.6916549132760267
+    },
+    "D2cum": {
+      "diff_ci95": [
+        0.0,
+        0.0
+      ],
+      "diff_to_best": 0.0,
+      "point": 0.6933721734353961
+    }
+  },
+  "atom_model": "D2cum",
+  "atom_model_best_point": "D2cum",
+  "bundle_file": "<PROJECT_ROOT>/project/models/final/frozen_bundle.joblib",
+  "bundle_sha256": "0520b4078451302fcc895e9fb3ec6a5ad0f3d8fa5e5893844cbf91d3702fc093",
+  "candidate_filter_validation": {
+    "atom_pairs_le_4p75": 1923494,
+    "atom_recall": 0.9926550329764481,
+    "residue_contacts_le_4p75": 971784,
+    "residue_model": "B",
+    "residue_recall": 0.9855111835551933,
+    "tau_cand": 0.0019026632529605336
+  },
+  "frozen_at": "2026-12-09 06:06:48",
+  "intra_residue_prior_validation": {
+    "classification": {
+      "average_precision": 0.9972133735740986,
+      "brier": 0.035848067130910696,
+      "ece": 0.0007672146089453898,
+      "f1": 0.9688688241069108,
+      "fn": 30152.0,
+      "fp": 25055.0,
+      "log_loss": 0.11034365123904513,
+      "mcc": 0.8175697200070638,
+      "n_rows": 1068978,
+      "positives": 889232.0,
+      "precision": 0.9716615675207971,
+      "prevalence": 0.8318524796581408,
+      "recall": 0.9660920884538569,
+      "roc_auc": 0.985972800565292,
+      "task": "intra_residue_inner_prior",
+      "threshold": 0.5121606118546845,
+      "threshold_source": "F1-optimal on this data",
+      "tn": 154691.0,
+      "tp": 859080.0,
+      "weighted_n": 1068978.0
+    },
+    "expected_weight": {
+      "bias": -0.00013409265693851223,
+      "mae": 0.06350795200920989,
+      "n_rows": 1068978,
+      "pearson_unweighted_rows": 0.872133430958451,
+      "rmse": 0.17315030354717784,
+      "spearman_unweighted_rows": 0.7335710799249211,
+      "task": "intra_residue_expected_weight",
+      "weighted_n": 1068978.0
+    }
+  },
+  "n_validation_atom_chains": 150,
+  "n_validation_chains": 800,
+  "region_assignment": {
+    "confusion_matrix_rows_true_cols_pred": {
+      "labels": [
+        "outside",
+        "inner",
+        "transition"
+      ],
+      "matrix": [
+        [
+          392851254.0,
+          157427.0,
+          137261.0
+        ],
+        [
+          637136.0,
+          909427.0,
+          42454.0
+        ],
+        [
+          211156.0,
+          72375.0,
+          50946.0
+        ]
+      ]
+    },
+    "region_metrics": {
+      "inner": {
+        "f1": 0.6666752191701188,
+        "fn": 679590.0,
+        "fp": 229802.0,
+        "mcc": 0.6748489475900412,
+        "precision": 0.7982828737681361,
+        "recall": 0.5723204975151305,
+        "tn": 393250617.0,
+        "tp": 909427.0
+      },
+      "transition": {
+        "f1": 0.180295786161964,
+        "fn": 283531.0,
+        "fp": 179715.0,
+        "mcc": 0.18284483492094436,
+        "precision": 0.2208695878366954,
+        "recall": 0.1523154058425542,
+        "tn": 394555244.0,
+        "tp": 50946.0
+      }
+    },
+    "t_cumulative": 0.329134464263916,
+    "t_inner": 0.33210182189941406,
+    "t_transition": 0.12381687760353088
+  },
+  "residue_evidence": {
+    "A": {
+      "diff_ci95": [
+        0.014717752767071482,
+        0.016028804330960482
+      ],
+      "diff_to_best": 0.015342265943921962,
+      "point": 0.7972417054003695
+    },
+    "B": {
+      "diff_ci95": [
+        0.0,
+        0.0
+      ],
+      "diff_to_best": 0.0,
+      "point": 0.8125839713442915
+    }
+  },
+  "residue_model": "B",
+  "residue_model_best_point": "B",
+  "run_signature": "22e3bf069b9431e4381e",
+  "s4_used_for_any_decision": false,
+  "selection_rule": "simplest candidate whose paired PDB-grouped bootstrap score difference to the best has a 95% interval including 0; scores: residue = mean AP(<=4.55, <=4.75); atom = mean AP(inner, cumulative <=4.75) at natural prevalence; smoothing = per-atom summed expected-weight MAE",
+  "smoothing_best_point": "A",
+  "smoothing_evidence": {
+    "A": {
+      "diff_ci95": [
+        0.0,
+        0.0
+      ],
+      "diff_to_best": 0.0,
+      "point": -2.6854923315813117
+    }
+  },
+  "smoothing_method": "A",
+  "thresholds": {
+    "atom_cumulative_le_4p75": 0.329134464263916,
+    "atom_inner": 0.33210182189941406,
+    "atom_transition": 0.12381687760353088,
+    "baseline_A_cal_le_4p55": 0.359619140625,
+    "baseline_A_raw_le_4p55": 0.93017578125,
+    "candidate_tau": 0.0019026632529605336,
+    "residue_le_4p55": 0.381591796875,
+    "residue_le_4p75": 0.38330078125
+  }
+}

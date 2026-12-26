@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+title: "Seq-rHpy-calculation"
+message: >-
+  If you use this software, please cite this software and the associated
+  research article when its publication details become available.
+type: software
+license: MIT
+authors:
+  - family-names: Gulati
+    given-names: Raghav
+  - family-names: Mishra
+    given-names: Abhishek
+  - family-names: Kumar
+    given-names: Aditya
+  - family-names: Bandyopadhyay
+    given-names: Debashree
+  - family-names: Sudipta
+    given-names: Swati
+repository-code: "https://github.com/debashreebanerjee/Seq-rHpy-calculation"
+abstract: >-
+  The microenvironment (MENV) method quantifies the hydrophobicity
+  of each chemical functional group in a protein using its surrounding
+  heavy atoms and burial. Its calculation traditionally requires an
+  experimental three-dimensional structure. This work investigates
+  whether the descriptor rHpy1 can be estimated directly from protein
+  sequence. Attention maps from the frozen ESM-2 protein language model
+  were used as features for gradient-boosted models predicting residue
+  contacts and heavy-atom contacts within a first shell of 4.55 Å and
+  an outer shell extending to 4.75 Å. Predicted neighbour lists were
+  combined with a sequence-based estimate of burial and published MENV
+  constants to calculate rHpy1 without structural input. On an
+  independent evaluation set, the atom-level contact model achieved
+  an average precision of 0.70 over 14,823 chains. Across 14,902
+  chains, predicted rHpy1 values agreed with structure-derived values
+  with a Pearson correlation of 0.52 and a mean absolute error of
+  0.18. Agreement was maintained for chains with less than 30 percent
+  sequence identity to the training data. Analysis using
+  structure-derived counterparts identified the burial estimate as
+  a larger source of error than contact prediction. These findings
+  demonstrate the potential to estimate microenvironment hydrophobicity
+  directly from protein sequence, particularly for buried and partly
+  buried functional groups.
+keywords:
+  - protein microenvironment
+  - hydrophobicity
+  - protein language model
+  - contact prediction
+  - ESM-2

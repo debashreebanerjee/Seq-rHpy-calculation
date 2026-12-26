@@ -1,0 +1,24 @@
+{
+  "expected_weight_summary": {
+    "atom_sum_bias": -0.9297941992919518,
+    "atom_sum_mae": 2.761753707814592,
+    "pair_mae_all_observed_pairs": 0.003643779617408375,
+    "total_predicted_weight": 310927283.7768631,
+    "total_true_weight": 337297050.6109711
+  },
+  "mapping_status_counts": {
+    "ambiguous_alignment": 44,
+    "chain_not_found_in_structure": 14,
+    "ok": 14823,
+    "sequence_mismatch": 36
+  },
+  "n_chains_evaluated": 14823,
+  "n_chains_predicted": 14917,
+  "n_chains_with_structure_labels": 14823,
+  "note": "Thresholds, calibration and models were frozen on S2 before this evaluation.",
+  "posthoc_rhpy1_smoothing": [],
+  "structural_interchain_contacts_not_predicted": {
+    "interchain_pairs_inner": 6199425,
+    "interchain_pairs_transition": 1737306
+  }
+}

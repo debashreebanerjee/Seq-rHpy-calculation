@@ -1,0 +1,18 @@
+Place the four pipeline input files in this folder.
+
+  s4_deduplicated.fasta      the test-dataset sequences (14,917 chain records)
+  MENV_Calculation_Draft.docx    its Table S2 lists the training-dataset PDB IDs
+  rsa_predictions_raw.json   predicted relative solvent accessibility for every chain
+  menv_results.json          structure-derived MENV rHpy reference values
+
+The names are matched by pattern, so "MENV_Calculation_Draft(1).docx" and similar
+variants are also found. To use different names, set them in config/run_config.yaml
+under "inputs:".
+
+None of these files is distributed with the repository. The first two are derived
+from the Protein Data Bank; the last two are produced by the RSA predictor and by
+the MENV program. See docs/README.md for how each one is built, and the data
+availability statement in the paper for where the deposited copies live.
+
+This placeholder is kept in version control (see .gitignore) so that the folder
+exists in a fresh clone. Everything else in inputs/ is ignored.

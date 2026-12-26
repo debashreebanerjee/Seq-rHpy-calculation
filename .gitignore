@@ -1,0 +1,47 @@
+# Pipeline inputs and working folders (never commit: large, and may hold credentials)
+inputs/*
+!inputs/PUT_YOUR_4_INPUT_FILES_HERE.txt
+project/
+RESULTS/
+EXPERIMENTS/
+logs/
+smoke_inputs/
+smoke_project/
+smoke_RESULTS/
+
+# Bulk predictions and model weights
+*.parquet
+*.csv.gz
+*.pkl
+*.joblib
+*.pt
+*.ckpt
+checkpoints/
+model_checkpoints/
+torch_hub/
+.cache/
+
+# Credentials
+rclone.conf
+*.key
+*.pem
+.env
+kaggle.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Keep the repository's lowercase results/ summary tables
+!/results/
+!/results/**

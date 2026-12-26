@@ -1,0 +1,102 @@
+{
+  "bin_edges": [
+    4.55,
+    4.6,
+    4.65,
+    4.7,
+    4.75
+  ],
+  "bin_weights_analytic": [
+    0.9453125,
+    0.6796875,
+    0.3203125,
+    0.0546875
+  ],
+  "bin_weights_empirical_s2_calibration": [
+    0.9452298501978574,
+    0.6780855142319087,
+    0.3194914103492594,
+    0.05416418090707393
+  ],
+  "contact_bundle_sha256": "0520b4078451302fcc895e9fb3ec6a5ad0f3d8fa5e5893844cbf91d3702fc093",
+  "data": "fit: S2 calibration-fold samples; validation: S2 validation chains; intra table: S2 FIT",
+  "fit_info": {
+    "A_fit_seconds": 0.0,
+    "B_fit_seconds": 0.9851760864257812,
+    "D_fit_seconds": 2.6853721141815186,
+    "inner_split_row_level_fallback": false,
+    "n_pdb_cal": 153,
+    "n_pdb_es": 152,
+    "n_pdb_fit": 457,
+    "n_rows_calibration": 42320,
+    "n_rows_early_stopping": 42993,
+    "n_rows_fit": 126530,
+    "strip_bin_marginal_calibration_fold": [
+      0.238274164422261,
+      0.23825818052262032,
+      0.2560576023603284,
+      0.26741005269481977
+    ],
+    "temperature_D": 1.0171829841227635,
+    "trees_B": 60,
+    "trees_D": 32
+  },
+  "frozen_at": "2026-12-09 06:10:35",
+  "leakage": {
+    "calibration_vs_validation_pdb_overlap": [],
+    "checked": true,
+    "fit_vs_validation_pdb_overlap": [],
+    "s2_used_vs_s4_pdb_overlap": []
+  },
+  "s4_used_for_any_decision": false,
+  "seconds": 154.3,
+  "selected_method": "A",
+  "selection": {
+    "best_point": "A",
+    "chosen": "A",
+    "evidence": {
+      "A": {
+        "diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "diff_to_best": 0.0,
+        "point": -4.267807448296066
+      }
+    },
+    "order": [
+      "A",
+      "B",
+      "D"
+    ],
+    "primary_metric": "per-atom summed rHpy1 contribution MAE (hard lists)"
+  },
+  "signature": "e34679a5e00ec23df8ca",
+  "smoothing_bundle_sha256": "61b935cd58691783bf91ca6c642e2070266550fe8e27f33736b3230c20ed1e76",
+  "smoothing_version": "probabilistic_strip_smoothing_v1",
+  "validation": {
+    "D_bin_summary": {
+      "log_loss": 1.369833867654161,
+      "marginal_log_loss": 1.3851237525788997,
+      "mean_predicted_q": [
+        0.23881213196496323,
+        0.23779490884544321,
+        0.25570917168448265,
+        0.26768378750511457
+      ],
+      "multiclass_brier": 0.7417016207731916,
+      "observed_bin_frequencies": [
+        0.23599046041000826,
+        0.2415991292350996,
+        0.254494214543715,
+        0.26791619581117715
+      ],
+      "top_label_accuracy": 0.2908153714963152
+    },
+    "n_true_strip_pairs": 334477,
+    "n_true_strip_pairs_stored": 288482,
+    "n_validation_chains": 150,
+    "n_validation_pdbs": 142
+  },
+  "wbar_A": 0.4787108466680285
+}

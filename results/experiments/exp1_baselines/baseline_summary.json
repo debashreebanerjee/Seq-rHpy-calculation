@@ -1,0 +1,31 @@
+{
+ "n_groups": 12279608,
+ "n_chains": 14902,
+ "n_pdb": 7922,
+ "cv_folds": 5,
+ "cv_grouping": "PDB entry + 30 % identity cluster (union)",
+ "max_train_rows_per_fold": 500000,
+ "pipeline": {
+  "pearson_r": 0.5233154795862733,
+  "MAE": 0.18281359168925054,
+  "ci": [
+   0.5217794329828072,
+   0.5248710955706108
+  ]
+ },
+ "best_baseline": {
+  "name": "Random forest, sequence + predicted RSA",
+  "pearson_r": 0.6118351567548037,
+  "MAE": 0.1569167618659338
+ },
+ "pipeline_significantly_better_pearson_than": [
+  "training-fold global mean",
+  "amino-acid-specific mean",
+  "functional-group-type mean",
+  "(amino acid, group) mean",
+  "Random forest, sequence features",
+  "gradient boosting (xgboost), sequence features",
+  "MLP, one-hot sequence window"
+ ],
+ "esm_embedding_baseline": "included"
+}
